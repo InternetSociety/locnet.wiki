@@ -1,4 +1,3 @@
-# Supply Model Logic
 ## Total Potential Users
 The model users limit the number of potential users of the system in multiple ways. First it determines  how many households are present in the study area. Out of those households it limits the users to household members above 10 years and below 80 years of age. Household users are then added to Service Provider users and Business users to determine the total potential users of the network. This treatment can result in an over-estimation of peak hour demand, as peak hour use profiles differ between service providers and business users. It may be corrected in the future.
 
