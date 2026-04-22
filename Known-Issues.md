@@ -1,5 +1,3 @@
-# Known Issues
-
 ## Network Scenarios with only Public Access Facilities
 Many of the financial modelling calculations of the tool depend on the operating structure of a company or cooperative with staff who sell services with recurring monthly payments. Public Access Facilities like Internet cafés do not conform to this model, they expect people to pay cash for ad-hoc access for a few hours a month, when the facility is open and has capacity. A community network that includes only a Public Access Facility will show zero network adoption because a network hasn’t been built. It will show zero monthly ARPU (annual revenue per user) for all subscriber types, because there are no network charges. It will result in a negative EBIT and EBITDA as costs will always exceed revenue.
 
